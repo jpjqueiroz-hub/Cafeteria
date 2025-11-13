@@ -1,0 +1,244 @@
+@charset "UTF-8";
+
+
+
+
+.wrapper{
+    display: flex;
+    margin: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    padding: 0px;
+    box-shadow: 0px 5px 15px #000000 ;
+}
+
+.boxLogo{
+    width: 100%;
+    background-color: rgb(247 230 211);
+    text-align: center;
+    height: 125px;
+}
+
+.ajusteLogo{
+    width:10%;
+    height: 125px;
+}
+
+.boxMenu{
+    width: 100%;
+    height:60px;
+    background-color: rgb(252 238 225);
+    /* padding-top: 2px;
+    padding-bottom: 1px; */
+    display: flex;
+    justify-content: center;     /* centraliza horizontalmente */
+    align-items: center;
+    font-size:  1.5em; ;
+    font-family: 'Copperplate Gothic Light', 'Copperplate Gothic', serif;
+    font-weight: 500;
+    color: rgb(47 36 27);
+}
+
+
+
+
+nav ul{
+    list-style: none;
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    gap: 60px;
+    
+}
+
+nav ul li{
+    float: left;
+    align-items: center;
+    text-align: center;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: rgb(47 36 27);
+}
+
+nav ul li a:hover{ /*hover (mouse sobre o link)*/
+	color: rgb(47 36 27);
+	/*text-decoration: underline;*/
+	border-bottom:  rgb(47 36 27) 2px solid;
+}
+
+
+
+.boxBanner{
+    width: 100%;
+    height: 400px;
+}
+
+.AjusteBanner{
+    width: 100%;
+    height: 400px;
+}
+
+
+.boxImgCardapio{
+    
+    width: 15%;
+    height: 500px;
+    margin: 2%;
+    background-color: blanchedalmond;
+}
+
+.boxBotoes{
+    width: 100%;
+    margin: 1%;
+
+}
+.botoes{
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.ajusteBotoes{
+    width: 15%;
+    border-radius: 30px;
+    font-family:  'Copperplate Gothic', serif; 
+    color: rgb(47 36 27);
+    text-decoration: none;
+    font-weight: 600;
+    border-color: rgb(47 36 27);
+    
+}
+.ajusteBotoes:hover{
+    color: rgb(255, 255, 255);
+	/*text-decoration: underline;*/
+    background-color: rgb(47 36 27);
+	border-bottom:  rgb(47 36 27) 2px solid;
+}
+
+
+.boxTextoSobre{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-family: 'Copperplate Gothic Light', 'Copperplate Gothic', serif;
+    font-size: 1.3em;
+    margin: 3%;
+}
+
+
+.boxMapa{
+    width: 50%;
+    margin-top:2%;
+}
+
+.boxEndereco{
+    margin-top: 2%;
+    width: 50%;
+    font-size: 3em;
+    font-family: 'Copperplate Gothic Light', 'Copperplate Gothic', serif;
+    color: rgb(47 36 27);
+    text-align: center;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* aproxima o botão do texto */
+  
+}
+
+.boxBotoes2{
+    width: auto;
+    margin: 0;
+    font-size: 0.5em;
+}
+.botoes2{
+    display: inline-block;
+    text-decoration: none;
+}
+.ajusteBotoes2{
+    width: auto;
+    border-radius: 30px;
+    padding: 10px 20px;
+    color: rgb(47 36 27);
+    text-decoration: none;
+    font-weight: 600;
+    border-color: rgb(47 36 27);
+}
+.ajusteBotoes2:hover{
+    color: rgb(255, 255, 255);
+	/*text-decoration: underline;*/
+    background-color: rgb(47 36 27);
+	border-bottom:  rgb(47 36 27) 2px solid;
+}
+
+
+
+
+
+
+.boxLinks{
+    width: 29.33%;
+    height: 152px;
+    background-color: rgb(75, 55, 38);
+    padding: 2%;
+    padding-top: 5% ;
+    text-align: center;
+    letter-spacing: 0.3;
+    font-size: 1.5em;
+    font-family: 'Copperplate Gothic Light', 'Copperplate Gothic', serif;
+    color: rgb(252 238 225);
+    margin-top: 2%;
+}
+
+.corLinks{
+    text-decoration: none;
+    color: rgb(252 238 225);
+    
+}
+
+.corLinks:hover{
+    color: rgb(252 238 225);
+	/*text-decoration: underline;*/
+	border-bottom: rgb(252 238 225) 2px solid;
+}
+
+
+.ajusteRedes{
+    width: 20%;
+    
+}
+
+.ajusteRedes2{
+    width: 25%;
+}
+
+.conecta{
+    height: 208.5px;
+    padding-top: 2%;
+}
+
+
+footer{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(47 36 27);
+    padding-top: 1%;
+    text-align: center;
+    font-family: 'Copperplate Gothic Light', 'Copperplate Gothic', serif;
+    font-size: 1em;
+    color: rgb(247, 237, 229);
+}
+
+
+

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/Delivery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Balthazar&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="Imagens/favicon.ico" type="image/x-icon">
+    <title>Melhor Cafeteria de SP</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="boxLogo">
+           <a href="Index.html"> <img src="Imagens/logoCafeteria.avif" class="ajusteLogo" alt="logoCafeteria"></a>
+        </div>
+        
+        
+        
+        <div class="boxMenu">
+            <nav>
+                <ul> 
+                    <li> <a href="Index.html"> Início </a></li>
+                    <li><a href="Cardapio.html"> Cardápio</a></li>
+                    <li><a href="Delivery.html">Delivery</a>  </li>
+                    <li><a href="Sobre.html"> Nossa História</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="boxFormularioDelivery">
+            <h2 class="tituloFormulario">Faça Seu Pedido</h2>
+        
+            <form class="formDelivery" method="post" id="fContato" action="jpj.queiroz@gmail.com">
+        
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required ><br><br>
+        
+                <label for="telefone">Telefone:</label><br>
+                <input type="text" id="telefone" name="telefone" placeholder="Ex: 11 98765-4321" required><br><br>
+        
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Ex: exemplo@gmail.com" required><br><br>
+        
+                <label for="endereco">Endereço:</label><br>
+                <input type="text" id="endereco" name="endereco" placeholder="Endereço Completo" required><br><br>
+        
+                <h3 class="tituloItens">Escolha os itens:</h3>
+        
+
+                <div class="colunasCheckboxes">
+                    <div class="Coluna">
+                    <label><input type="checkbox" name="itens" value="espresso" > Espresso</label> <br>
+                    <label><input type="checkbox" name="itens" value="cappuccino"> Cappuccino</label> <br>
+                    <label><input type="checkbox" name="itens" value="mochaccinno"> Mochaccinno</label> <br>
+                    <label><input type="checkbox" name="itens" value="frapuccinno"> Frapuccinno</label> <br>
+                    </div>
+                
+                    <div class="Coluna">
+                    <label><input type="checkbox" name="itens" value="agua"> Água</label> <br>
+                    <label><input type="checkbox" name="itens" value="suco"> Suco</label> <br>
+                    <label><input type="checkbox" name="itens" value="refrigerante"> Refrigerante</label> <br>
+                    <label><input type="checkbox" name="itens" value="limonada"> Limonada Suiça</label> <br>
+                    </div>
+
+                    <div class="Coluna">
+                    <label><input type="checkbox" name="itens" value="americano"> Café Americano</label> <br>
+                    <label><input type="checkbox" name="itens" value="misto"> Misto Quente</label> <br>
+                    <label><input type="checkbox" name="itens" value="pao_calabresa"> Pão de Calabresa</label> <br>
+                    <label><input type="checkbox" name="itens" value="quiche"> Quiche</label> <br>
+                    </div>
+
+                    <div class="Coluna">
+                    <label><input type="checkbox" name="itens" value="bolo_cenoura"> Bolo de Cenoura</label> <br>
+                    <label><input type="checkbox" name="itens" value="petit_gateau"> Petit Gâteau</label> <br>
+                    <label><input type="checkbox" name="itens" value="panqueca"> Panqueca Doce</label> <br>
+                    <label><input type="checkbox" name="itens" value="pudim"> Pudim</label> <br>
+                    </div>
+        
+        
+                </div>
+                <label for="mensagem">Mensagem (opcional):</label><br>
+                <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+        
+                <br><br>
+                <button type="submit" class="botaoEnviar">Enviar Pedido</button>
+        
+            </form>
+        </div>
+
+        <div class="boxLinks">
+            <a href="Index.html" class="corLinks"> Início</a> <br> <br> <br>
+            <a href="Cardapio.html" class="corLinks"> Conheça Nosso Cardapio</a>
+        </div>
+
+        <div class="boxLinks">
+            <a href="Delivery.html" class="corLinks"> Faça Seu Pedido</a> <br> <br> <br>
+            <a href="Sobre.html" class="corLinks"> Conheça  a Nossa História</a>
+        </div>
+
+        <div class="boxLinks conecta">
+            <img src="Imagens/whatsapp.webp" class="ajusteRedes2" alt="">
+            <img src="Imagens/instagram.png" class="ajusteRedes" alt="">
+            <img src="Imagens/FaceBook.png" class="ajusteRedes" alt=""> <br> <br>
+            Conecte-se
+
+        </div>
+
+        
+        <footer>
+            Todos os Direitos Reservados - 2025
+        </footer>
+
+    </div>
+</body>
+</html>
